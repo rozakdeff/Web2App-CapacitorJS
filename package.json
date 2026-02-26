@@ -1,0 +1,21 @@
+{
+  "name": "capacitor-webtoapk-builder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first Website-to-Android (APK/AAB) builder powered by Capacitor.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "web2app": "packages/cli/src/bin.js"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "start": "node packages/cli/src/bin.js",
+    "doctor": "node packages/cli/src/bin.js doctor",
+    "cli": "node packages/cli/src/bin.js",
+    "init:wizard": "node packages/cli/src/bin.js init --wizard",
+    "check:syntax": "node --check scripts/setup.mjs && node --check packages/cli/src/bin.js && node --check packages/engine/src/index.js"
+  }
+}

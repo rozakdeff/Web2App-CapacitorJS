@@ -1,0 +1,10 @@
+node_modules/
+workspaces/
+*.log
+.DS_Store
+.gradle/
+**/.gradle/
+**/local.properties
+templates/base-capacitor/node_modules/
+templates/base-capacitor/android/.idea/
+.vscode/
